@@ -1,5 +1,6 @@
 import '../../css/about.css'
 import photo from '../../assets/Brian.png'
+import Lanyard from '../ui/Lanyard'
 const tags = [
   { label: 'Trinity College Dublin', color: '' },
   { label: 'Interactive Digital Media', color: 'red' },
@@ -16,17 +17,8 @@ export default function About() {
       <div className="about__grid">
         {/* Left: photo frame */}
         <div className="about__left">
-          <div className="about__photo-frame">
-            <div className="about__tape" aria-hidden="true" />
-            {/* <div className="about__photo-placeholder">
-              📷<br />Your photo here<br />
-              <span style={{ fontSize: '0.7rem', opacity: 0.6 }}>Replace with &lt;img&gt;</span>
-            </div> */}
-            <img
-              src={photo}
-              alt="Pojui Hsiao"
-              className="about__photo"
-            />
+          <div className="about__photo-frame about__photo-frame--lanyard">
+            <Lanyard position={[0, 0, 13]} gravity={[0, -40, 0]} fov={20} frontImage={photo} />
           </div>
           <span className="about__caption">Pojui Hsiao, Dublin '25</span>
         </div>

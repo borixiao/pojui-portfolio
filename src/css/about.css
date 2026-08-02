@@ -40,6 +40,14 @@
   /* border-radius: 12px; */
 }
 
+.about__photo-frame--lanyard {
+  cursor: grab;
+}
+
+.about__photo-frame--lanyard .lanyard-wrapper {
+  height: 100%;
+}
+
 .about__photo-placeholder {
   font-family: var(--font-hand);
   font-size: 1rem;
@@ -47,18 +55,6 @@
   text-align: center;
   padding: 1rem;
   line-height: 1.5;
-}
-
-/* Decorative tape strip on photo */
-.about__tape {
-  position: absolute;
-  top: 16px;
-  left: 50%;
-  transform: translateX(-50%) rotate(-2deg);
-  width: 70px;
-  height: 20px;
-  background: rgba(196, 147, 58, 0.4);
-  border: 1px solid rgba(196, 147, 58, 0.6);
 }
 
 .about__caption {

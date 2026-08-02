@@ -3,7 +3,6 @@ import '../../css/hero.css'
 import AppleLogo from '../illustrations/AppleLogo'
 import TextType from '../ui/TextType'
 import Pencil from '../illustrations/Pencil'
-// import Kirby from '../illustrations/Kirby'
 
 const workspaceObjects = [
   { className: 'hero__object hero__object--notebook', label: 'Notebook' },
@@ -21,7 +20,6 @@ export default function Hero() {
           <span key={item.label} className={item.className} />
         ))}
         <Pencil className="hero__pencil" size={130} />
-        {/* <Kirby className="hero__kirby" size={148} /> */}
       </div>
 
       {/* MacBook with stickers */}

@@ -7,7 +7,9 @@
       "Bash(npm install *)",
       "Bash(npm list *)",
       "Bash(pip install *)",
-      "Bash(python3 -c ' *)"
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s http://localhost:5173/)",
+      "WebFetch(domain:reactbits.dev)"
     ]
   }
 }
