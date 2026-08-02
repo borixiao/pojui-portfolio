@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;display=swap');
+    </style>
+  </defs>
+  <!-- Background -->
+  <rect width="32" height="32" rx="6" fill="#f5f0e8"/>
+  <!-- "P" in Caveat bold -->
+  <text
+    x="4" y="26"
+    font-family="Caveat, cursive"
+    font-size="26"
+    font-weight="700"
+    fill="#1a1714"
+    letter-spacing="-1"
+  >P</text>
+  <!-- Red dot -->
+  <circle cx="26" cy="24" r="3" fill="#c94040"/>
+</svg>
