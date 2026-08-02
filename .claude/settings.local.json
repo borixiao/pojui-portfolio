@@ -5,7 +5,9 @@
       "mcp__Claude_Preview__preview_start",
       "mcp__Claude_Preview__preview_screenshot",
       "Bash(npm install *)",
-      "Bash(npm list *)"
+      "Bash(npm list *)",
+      "Bash(curl -s http://localhost:5173/)",
+      "WebFetch(domain:reactbits.dev)"
     ]
   }
 }
