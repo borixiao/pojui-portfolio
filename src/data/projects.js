@@ -56,34 +56,6 @@ export const projects = [
     demo: 'https://borixiao.github.io/midterm-1/',
     tag: "WEB DEV",
   },
-  {
-    id: 4,
-    title: "Hybrid Plant Ecology",
-    category: "VR / Unity",
-    description:
-      "A speculative VR ecosystem built in Unity exploring hybrid organism design. Imagines plant-animal chimeras evolving in response to climate scenarios — part science fiction, part ecological commentary.",
-    tech: ["Unity", "C#", "VR", "3D Modelling"],
-    image: hybridImg,
-    color: "#d4e0d8",
-    accent: "#6b9e7a",
-    github: null,
-    demo: null,
-    tag: "VR / CREATIVE",
-  },
-  {
-    id: 5,
-    title: "The Return",
-    category: "Interactive Fiction",
-    description:
-      "An experimental interactive horror narrative created with Twine. Inspired by Eastern Folk Horror and psychological thriller storytelling, the project explores memory, guilt, and karmic cycles through branching narrative design, religious symbolism, and atmosphere-driven interaction.",
-    tech: ["Twine", "Narrative Design", "Interactive Storytelling", "Sound Design"],
-    image: returnImg,
-    color: "#d8d2cc",
-    accent: "#7a5c52",
-    github: null,
-    demo: "https://brian0725.itch.io/the-return-10",
-    tag: "HORROR / NARRATIVE",
-  },
 ];
 
 export const designProjects = [
@@ -115,16 +87,6 @@ export const designProjects = [
 
 export const processingProjects = [
   {
-    id: 'p0',
-    title: 'The Shape of Freedom',
-    description:
-      'Webcam silhouette detection dissolves the human form into a flock of animated birds. Built with Processing, OpenCV background subtraction, and a custom Bird physics system.',
-    tech: ['Processing', 'OpenCV', 'Webcam', 'Generative Art'],
-    liveCanvas: 'bird', // signals the card to render BirdCanvas instead of an image
-    sourceCode: null,
-    demo: null,
-  },
-  {
     id: 'p1',
     title: 'Particle Flow',
     description: 'Generative particle system reacting to mouse movement.',
@@ -141,11 +103,23 @@ export const processingProjects = [
     demo: null,
   },
   {
-    id: 'p3',
-    title: 'Recursive Tree',
-    description: 'Interactive fractal tree grown with keyboard controls.',
-    image: null,
+    id: 'p4',
+    title: 'Hybrid Plant Ecology',
+    description:
+      'A speculative VR ecosystem built in Unity exploring hybrid organism design. Imagines plant-animal chimeras evolving in response to climate scenarios — part science fiction, part ecological commentary.',
+    tech: ['Unity', 'C#', 'VR', '3D Modelling'],
+    image: hybridImg,
     sourceCode: null,
     demo: null,
+  },
+  {
+    id: 'p5',
+    title: 'The Return',
+    description:
+      'An experimental interactive horror narrative created with Twine. Inspired by Eastern Folk Horror and psychological thriller storytelling, the project explores memory, guilt, and karmic cycles through branching narrative design, religious symbolism, and atmosphere-driven interaction.',
+    tech: ['Twine', 'Narrative Design', 'Interactive Storytelling', 'Sound Design'],
+    image: returnImg,
+    sourceCode: null,
+    demo: 'https://brian0725.itch.io/the-return-10',
   },
 ]

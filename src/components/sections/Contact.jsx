@@ -3,18 +3,18 @@ import '../../css/contact.css'
 const socialLinks = [
   {
     name: 'Email',
-    handle: 'pojui@example.com',
-    href: 'mailto:pojui@example.com',
+    handle: 'ntue19037@gmail.com',
+    href: 'mailto:ntue19037@gmail.com',
   },
   {
     name: 'LinkedIn',
-    handle: '/in/pojui-hsiao',
-    href: 'https://linkedin.com/in/pojui-hsiao',
+    handle: 'https://www.linkedin.com/in/pojui-hsiao-183797333',
+    href: 'https://www.linkedin.com/in/pojui-hsiao-183797333',
   },
   {
     name: 'GitHub',
-    handle: '@pojui-hsiao',
-    href: 'https://github.com/pojui-hsiao',
+    handle: '@borixiao',
+    href: 'https://github.com/borixiao?tab=repositories',
   },
 ]
 
@@ -31,12 +31,12 @@ export default function Contact() {
             together.
           </h2>
           <p className="contact__subtext">
-            Open to collaborations, internships, freelance work, and interesting 
-            conversations. I'm especially interested in projects at the edge of 
+            Open to collaborations, internships, freelance work, and interesting
+            conversations. I'm especially interested in projects at the edge of
             design, technology, and storytelling.
           </p>
-          <a href="mailto:pojui@example.com" className="contact__email-link">
-            pojui@example.com ↗
+          <a href="mailto:ntue19037@gmail.com" className="contact__email-link">
+            ntue19037@gmail.com ↗
           </a>
           <div>
             <span className="contact__annotation">Don't be a stranger ☻</span>

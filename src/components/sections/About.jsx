@@ -16,11 +16,13 @@ export default function About() {
     <section className="about" id="about">
       <div className="about__grid">
         {/* Left: photo frame */}
-        <div className="about__left">
-          <div className="about__photo-frame about__photo-frame--lanyard">
-            <Lanyard position={[0, 0, 13]} gravity={[0, -40, 0]} fov={20} frontImage={photo} />
-          </div>
+        {/* <div className="about__left">
+          
           <span className="about__caption">Pojui Hsiao, Dublin '25</span>
+        </div> */}
+
+        <div className="about__photo-frame--lanyard">
+          <Lanyard position={[0, 0, 13]} gravity={[0, -40, 0]} fov={20} frontImage={photo} />
         </div>
 
         {/* Right: text */}

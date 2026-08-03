@@ -531,21 +531,6 @@
   color: var(--ink-muted);
 }
 
-/* ── Live p5.js sketch card (full-width) ── */
-.processing-block--wide {
-  grid-column: 1 / -1;
-}
-
-.processing-block__sketch {
-  margin-bottom: 1rem;
-}
-
-.processing-block__sketch canvas {
-  display: block;
-  width: 100% !important;
-  height: auto !important;
-}
-
 /* ── Project detail panel (revealed on folder card click) ── */
 .processing-detail {
   animation: detailReveal 0.35s ease both;

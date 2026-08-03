@@ -1,6 +1,5 @@
 import '../../css/projects.css'
 import { processingProjects } from '../../data/projects.js'
-import BirdSilhouette from '../illustrations/BirdSilhouette'
 
 export default function ProcessingProjects() {
   return (
@@ -9,27 +8,20 @@ export default function ProcessingProjects() {
         <div className="processing-section__header">
           <div>
             <p className="section-label">Creative Coding</p>
-            <h2>Processing<br /><em style={{ fontStyle: 'italic', fontFamily: 'var(--font-display)' }}>&amp; p5.js</em></h2>
+            <h2>Experiments</h2>
           </div>
           <span className="processing-section__subtext">generative experiments ↓</span>
         </div>
 
         <div className="processing-section__grid processing-section__grid--open">
           {processingProjects.map(p => (
-            <div key={p.id} className={`processing-block${p.liveCanvas === 'bird' ? ' processing-block--wide' : ''}`}>
-
-              {p.liveCanvas === 'bird' ? (
-                <div className="processing-block__sketch">
-                  <BirdSilhouette />
-                </div>
-              ) : (
-                <div className="processing-block__img">
-                  {p.image
-                    ? <img src={p.image} alt={p.title} />
-                    : <div className="processing-block__placeholder"><span>{p.title}</span></div>
-                  }
-                </div>
-              )}
+            <div key={p.id} className="processing-block">
+              <div className="processing-block__img">
+                {p.image
+                  ? <img src={p.image} alt={p.title} />
+                  : <div className="processing-block__placeholder"><span>{p.title}</span></div>
+                }
+              </div>
 
               <p className="processing-block__label">Creative Coding</p>
               <h3 className="processing-block__title">{p.title}</h3>

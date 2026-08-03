@@ -41,6 +41,7 @@
 }
 
 .about__photo-frame--lanyard {
+  height: 800px;
   cursor: grab;
 }
 
