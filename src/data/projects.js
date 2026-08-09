@@ -13,6 +13,7 @@ import returnImg from '../assets/return.png'
 import processing1 from '../assets/spaceFuelRun.png'
 import Solarsystem from '../assets/Solarsystem.png'
 import Fleurdeserre from '../assets/Fleurdeserre.png'
+import winhornImg from '../assets/winhorn-mockup.png'
 export const projects = [
   {
     id: 1,
@@ -54,6 +55,20 @@ export const projects = [
     accent: "#9b7aad",
     github: 'https://github.com/borixiao/midterm-1',
     demo: 'https://borixiao.github.io/midterm-1/',
+    tag: "WEB DEV",
+  },
+  {
+    id: 4,
+    title: "Winhorn Ecommerce",
+    category: "Web App",
+    description:
+      "A full-stack e-commerce platform for a sporting goods brand. Includes a public storefront with brand-based category browsing, product listings and detail pages, member registration and login, and a full shopping cart and checkout flow. A companion admin dashboard manages products, categories and subcategories, members, and orders, all backed by a MySQL database.",
+    tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "phpMyAdmin", "InfinityFree"],
+    image: winhornImg,
+    color: "#dce6ec",
+    accent: "#4a7fa5",
+    github: 'https://github.com/borixiao/Grad_Project2/tree/agent/portfolio-polish',
+    demo: 'https://winhorn-shopping.fwh.is/',
     tag: "WEB DEV",
   },
 ];
