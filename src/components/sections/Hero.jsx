@@ -1,6 +1,7 @@
 import '../../css/hero.css'
 import TextType from '../ui/TextType'
 import { useLanguage } from '../../i18n/LanguageContext'
+import heroPhoto from '../../assets/london-photo.jpg'
 
 export default function Hero() {
   const { lang, t } = useLanguage()
@@ -20,42 +21,48 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="hero__content">
-        <h1 className="hero__headline">
-          <span className="hero__headline-role">
-            <TextType
-              key={`roles-${lang}`}
-              text={[t('hero.roleDesigner'), t('hero.roleDeveloper'), t('hero.roleCreativeCoder')]}
-              typingSpeed={70}
-              deletingSpeed={40}
-              pauseDuration={1800}
-              initialDelay={300}
-              loop
-              showCursor
-            />
-          </span>
-          <br />
-          <em>{t('hero.headlineEm')}</em> {t('hero.headlineTail')}
-        </h1>
+      <div className="hero__grid">
+        <div className="hero__content">
+          <h1 className="hero__headline">
+            <span className="hero__headline-role">
+              <TextType
+                key={`roles-${lang}`}
+                text={[t('hero.roleDesigner'), t('hero.roleDeveloper'), t('hero.roleCreativeCoder')]}
+                typingSpeed={70}
+                deletingSpeed={40}
+                pauseDuration={1800}
+                initialDelay={300}
+                loop
+                showCursor
+              />
+            </span>
+            <br />
+            <em>{t('hero.headlineEm')}</em> {t('hero.headlineTail')}
+          </h1>
 
-        <TextType
-          key={`tagline-${lang}`}
-          as="p"
-          className="hero__tagline"
-          text={[t('hero.tagline')]}
-          typingSpeed={16}
-          initialDelay={2400}
-          loop={false}
-          showCursor={false}
-        />
+          <TextType
+            key={`tagline-${lang}`}
+            as="p"
+            className="hero__tagline"
+            text={[t('hero.tagline')]}
+            typingSpeed={16}
+            initialDelay={2400}
+            loop={false}
+            showCursor={false}
+          />
 
-        <div className="hero__cta">
-          <a href="#projects" className="btn btn-primary">
-            {t('hero.ctaProjects')}
-          </a>
-          <a href="#contact" className="btn">
-            {t('hero.ctaContact')}
-          </a>
+          <div className="hero__cta">
+            <a href="#projects" className="btn btn-primary">
+              {t('hero.ctaProjects')}
+            </a>
+            <a href="#contact" className="btn">
+              {t('hero.ctaContact')}
+            </a>
+          </div>
+        </div>
+
+        <div className="hero__photo">
+          <img src={heroPhoto} alt="Pojui Hsiao" />
         </div>
       </div>
 
