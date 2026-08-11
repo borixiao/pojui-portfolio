@@ -61,6 +61,19 @@ export default function Hero() {
           /><span className="hero__name-dot" style={{ opacity: nameDone ? 1 : 0, transition: 'opacity 0.3s ease' }}>.</span>
         </h1>
 
+        <div className="hero__roles">
+          <TextType
+            key={`roles-${lang}`}
+            text={[t('hero.roleDesigner'), t('hero.roleDeveloper'), t('hero.roleCreativeCoder')]}
+            typingSpeed={70}
+            deletingSpeed={40}
+            pauseDuration={1800}
+            initialDelay={1900}
+            loop
+            showCursor
+          />
+        </div>
+
         <TextType
           key={`tagline-${lang}`}
           as="p"

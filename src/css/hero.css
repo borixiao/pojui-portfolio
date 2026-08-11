@@ -69,6 +69,16 @@
   color: var(--accent-red);
 }
 
+.hero__roles {
+  margin: clamp(0.9rem, 2vw, 1.4rem) auto 0;
+  font-family: var(--font-mono);
+  font-size: clamp(0.95rem, 2vw, 1.3rem);
+  letter-spacing: 0.04em;
+  color: var(--accent-red);
+  min-height: 1.4em;
+  animation: fadeUp 0.8s ease 0.34s both;
+}
+
 .hero__tagline {
   max-width: 610px;
   margin: clamp(2.5rem, 5vw, 4rem) auto 0;
