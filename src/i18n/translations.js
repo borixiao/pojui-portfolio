@@ -15,11 +15,19 @@ export const translations = {
   },
 
   hero: {
-    eyebrow: {
-      en: 'Creative technology portfolio',
-      'zh-TW': '創意科技作品集',
-      'zh-CN': '创意科技作品集',
+    badge: { en: 'Based in Dublin', 'zh-TW': '駐點都柏林', 'zh-CN': '常驻都柏林' },
+    topMetaRole: {
+      en: 'Creative technologist · Web & AI',
+      'zh-TW': '創意科技工作者 · Web & AI',
+      'zh-CN': '创意科技工作者 · Web & AI',
     },
+    topMetaEdu: {
+      en: 'Trinity College Dublin · remote',
+      'zh-TW': '都柏林三一學院 · remote',
+      'zh-CN': '都柏林圣三一学院 · remote',
+    },
+    headlineEm: { en: 'building', 'zh-TW': '打造', 'zh-CN': '打造' },
+    headlineTail: { en: 'thoughtful ideas.', 'zh-TW': '有想法的作品。', 'zh-CN': '有想法的作品。' },
     tagline: {
       en: 'Interactive Digital Media student designing refined web experiences, AI experiments, and creative technology systems.',
       'zh-TW': '互動數位媒體研究生,專注於打造精緻的網頁體驗、AI 實驗與創意科技系統。',
@@ -30,7 +38,13 @@ export const translations = {
     roleCreativeCoder: { en: 'Creative Coder', 'zh-TW': '創意程式設計師', 'zh-CN': '创意程序设计师' },
     ctaProjects: { en: 'View Projects ↓', 'zh-TW': '查看作品 ↓', 'zh-CN': '查看作品 ↓' },
     ctaContact: { en: 'Contact Me', 'zh-TW': '聯絡我', 'zh-CN': '联系我' },
-    metaBasedIn: { en: 'Based in Dublin', 'zh-TW': '駐點都柏林', 'zh-CN': '常驻都柏林' },
+    stackLabel: { en: 'STACK', 'zh-TW': '技術棧', 'zh-CN': '技术栈' },
+    eduLabel: { en: 'EDUCATION', 'zh-TW': '學歷', 'zh-CN': '学历' },
+    eduValue: {
+      en: 'Trinity College Dublin · Interactive Digital Media',
+      'zh-TW': '都柏林三一學院 · 互動數位媒體',
+      'zh-CN': '都柏林圣三一学院 · 互动数字媒体',
+    },
     scroll: { en: 'Scroll', 'zh-TW': '滾動', 'zh-CN': '滚动' },
   },
 
