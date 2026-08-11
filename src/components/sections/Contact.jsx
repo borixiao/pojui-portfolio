@@ -1,4 +1,5 @@
 import '../../css/contact.css'
+import { useLanguage } from '../../i18n/LanguageContext'
 
 const socialLinks = [
   {
@@ -19,33 +20,31 @@ const socialLinks = [
 ]
 
 export default function Contact() {
+  const { t } = useLanguage()
+
   return (
     <section className="contact" id="contact">
       <div className="contact__inner">
         {/* Left */}
         <div className="contact__left">
-          <p className="section-label">Contact</p>
+          <p className="section-label">{t('contact.label')}</p>
           <h2 className="contact__heading">
-            Let's make<br />
-            <em>something</em><br />
-            together.
+            {t('contact.headingLine1')}<br />
+            <em>{t('contact.headingEm')}</em><br />
+            {t('contact.headingLine3')}
           </h2>
-          <p className="contact__subtext">
-            Open to collaborations, internships, freelance work, and interesting
-            conversations. I'm especially interested in projects at the edge of
-            design, technology, and storytelling.
-          </p>
+          <p className="contact__subtext">{t('contact.subtext')}</p>
           <a href="mailto:ntue19037@gmail.com" className="contact__email-link">
             ntue19037@gmail.com ↗
           </a>
           <div>
-            <span className="contact__annotation">Don't be a stranger ☻</span>
+            <span className="contact__annotation">{t('contact.annotation')}</span>
           </div>
         </div>
 
         {/* Right */}
         <div className="contact__right">
-          <p className="contact__links-heading">Find me on</p>
+          <p className="contact__links-heading">{t('contact.findMeOn')}</p>
           <div className="contact__social-links">
             {socialLinks.map(link => (
               <a
@@ -66,14 +65,12 @@ export default function Contact() {
 
       {/* Footer */}
       <div className="contact__footer">
-        <span className="contact__footer-copy">
-          © 2025 Pojui Hsiao — Built with React + Vite
-        </span>
+        <span className="contact__footer-copy">{t('contact.footerCopy')}</span>
         <button
           className="contact__footer-back"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
-          ↑ Back to top
+          {t('contact.backToTop')}
         </button>
       </div>
     </section>

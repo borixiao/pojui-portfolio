@@ -2,6 +2,7 @@ import { useRef, useState, useEffect, useCallback } from 'react'
 import '../../css/video.css'
 import videoSrc from '../../assets/yibulianghbu-compressed.mp4'
 import videoPoster from '../../assets/yibulianghbu-cover.jpg'
+import { useLanguage } from '../../i18n/LanguageContext'
 
 /* ── helpers ─────────────────────────────────────────────── */
 const fmt = (s) => {
@@ -20,7 +21,6 @@ const videoMeta = {
   format: 'MP4 · H.264',
   category: 'FILM / MOTION',
   tools: ['Premiere Pro', 'After Effects'],
-  desc: 'A motion piece exploring rhythm, movement, and urban geometry through careful editing and sound synchronisation.',
 }
 
 /* ── Tape reel SVG ───────────────────────────────────────── */
@@ -71,6 +71,7 @@ function VUMeter({ active }) {
 
 /* ── Main component ─────────────────────────────────────── */
 export default function VideoSection() {
+  const { t } = useLanguage()
   const videoRef = useRef(null)
   const progressRef = useRef(null)
   const [playing, setPlaying] = useState(false)
@@ -133,11 +134,11 @@ export default function VideoSection() {
         {/* ── Header ─────────────────────────────────── */}
         <div className="video-section__header">
           <div>
-            <p className="section-label">Film &amp; Motion</p>
-            <h2 className="video-section__title">Video <em>Works</em></h2>
+            <p className="section-label">{t('video.label')}</p>
+            <h2 className="video-section__title">{t('video.heading')}</h2>
           </div>
           <div className="video-section__counter">
-            <span className="vp-mono vp-mono--dim">SCREENING</span>
+            <span className="vp-mono vp-mono--dim">{t('video.screening')}</span>
             <span className="vp-mono">01 / 01</span>
           </div>
         </div>
@@ -216,7 +217,7 @@ export default function VideoSection() {
           <div className="vp__controls">
             {/* transport */}
             <div className="vp__transport">
-              <button className="vp__ctrl" onClick={() => skip(-10)} title="Rewind 10s">
+              <button className="vp__ctrl" onClick={() => skip(-10)} title={t('video.rewind')}>
                 <span>◀◀</span>
               </button>
               <button className="vp__ctrl vp__ctrl--play" onClick={toggle}>
@@ -225,10 +226,10 @@ export default function VideoSection() {
                   {playing ? 'PAUSE' : 'PLAY'}
                 </span>
               </button>
-              <button className="vp__ctrl" onClick={() => skip(10)} title="Forward 10s">
+              <button className="vp__ctrl" onClick={() => skip(10)} title={t('video.forward')}>
                 <span>▶▶</span>
               </button>
-              <button className="vp__ctrl" onClick={() => setMuted(m => !m)} title="Mute">
+              <button className="vp__ctrl" onClick={() => setMuted(m => !m)} title={t('video.mute')}>
                 <span style={{ fontSize: '0.75rem' }}>{muted ? '🔇' : '🔊'}</span>
               </button>
             </div>
@@ -252,7 +253,7 @@ export default function VideoSection() {
           <div className="vp__meta">
             <div className="vp__meta-col">
               <div className="vp__meta-field">
-                <span className="vp-mono vp-mono--dim">TITLE</span>
+                <span className="vp-mono vp-mono--dim">{t('video.titleLabel')}</span>
                 <span className="vp-mono vp__meta-val">{videoMeta.title}</span>
               </div>
               <div className="vp__meta-field">
@@ -262,26 +263,26 @@ export default function VideoSection() {
             </div>
             <div className="vp__meta-col">
               <div className="vp__meta-field">
-                <span className="vp-mono vp-mono--dim">YEAR</span>
+                <span className="vp-mono vp-mono--dim">{t('video.yearLabel')}</span>
                 <span className="vp-mono vp__meta-val">{videoMeta.year}</span>
               </div>
               <div className="vp__meta-field">
-                <span className="vp-mono vp-mono--dim">FORMAT</span>
+                <span className="vp-mono vp-mono--dim">{t('video.formatLabel')}</span>
                 <span className="vp-mono vp__meta-val">{videoMeta.format}</span>
               </div>
             </div>
             <div className="vp__meta-col">
               <div className="vp__meta-field">
-                <span className="vp-mono vp-mono--dim">DURATION</span>
+                <span className="vp-mono vp-mono--dim">{t('video.durationLabel')}</span>
                 <span className="vp-mono vp__meta-val">{fmt(duration)}</span>
               </div>
               <div className="vp__meta-field">
-                <span className="vp-mono vp-mono--dim">TOOLS</span>
+                <span className="vp-mono vp-mono--dim">{t('video.toolsLabel')}</span>
                 <span className="vp-mono vp__meta-val">{videoMeta.tools.join(' · ')}</span>
               </div>
             </div>
             <div className="vp__meta-col vp__meta-col--desc">
-              <p className="vp__meta-desc">{videoMeta.desc}</p>
+              <p className="vp__meta-desc">{t('video.desc')}</p>
             </div>
           </div>
 

@@ -3,6 +3,7 @@ import '../../css/hero.css'
 import AppleLogo from '../illustrations/AppleLogo'
 import TextType from '../ui/TextType'
 import Pencil from '../illustrations/Pencil'
+import { useLanguage } from '../../i18n/LanguageContext'
 
 const workspaceObjects = [
   { className: 'hero__object hero__object--notebook', label: 'Notebook' },
@@ -12,6 +13,7 @@ const workspaceObjects = [
 
 export default function Hero() {
   const [nameDone, setNameDone] = useState(false)
+  const { lang, t } = useLanguage()
 
   return (
     <section className="hero" id="home">
@@ -37,9 +39,10 @@ export default function Hero() {
 
       <div className="hero__content">
         <TextType
+          key={`eyebrow-${lang}`}
           as="p"
           className="hero__eyebrow"
-          text={["Creative technology portfolio"]}
+          text={[t('hero.eyebrow')]}
           typingSpeed={55}
           initialDelay={300}
           loop={false}
@@ -59,11 +62,10 @@ export default function Hero() {
         </h1>
 
         <TextType
+          key={`tagline-${lang}`}
           as="p"
           className="hero__tagline"
-          text={[
-            "Interactive Digital Media student designing refined web experiences, AI experiments, and creative technology systems."
-          ]}
+          text={[t('hero.tagline')]}
           typingSpeed={18}
           initialDelay={2600}
           loop={false}
@@ -72,16 +74,16 @@ export default function Hero() {
 
         <div className="hero__cta">
           <a href="#projects" className="btn btn-primary">
-            View Projects ↓
+            {t('hero.ctaProjects')}
           </a>
           <a href="#contact" className="btn">
-            Contact Me
+            {t('hero.ctaContact')}
           </a>
         </div>
       </div>
 
       <div className="hero__meta hero__meta--left">
-        <span>Based in Dublin</span>
+        <span>{t('hero.metaBasedIn')}</span>
         <span>TCD / IDM</span>
       </div>
 
@@ -93,7 +95,7 @@ export default function Hero() {
 
       <div className="hero__scroll" aria-hidden="true">
         <div className="hero__scroll-line" />
-        <span>Scroll</span>
+        <span>{t('hero.scroll')}</span>
       </div>
     </section>
   )

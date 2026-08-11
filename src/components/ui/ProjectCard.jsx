@@ -1,5 +1,11 @@
+import { useLanguage, pick } from '../../i18n/LanguageContext'
+
 export default function ProjectCard({ project }) {
-  const { title, category, description, tech, color, accent, github, demo, tag, image } = project
+  const { title, color, accent, github, demo, image } = project
+  const { lang, t } = useLanguage()
+  const category = pick(project.category, lang)
+  const description = pick(project.description, lang)
+  const tag = pick(project.tag, lang)
 
   return (
     <article className="project-card">
@@ -20,25 +26,25 @@ export default function ProjectCard({ project }) {
         <p className="project-card__desc">{description}</p>
 
         <div className="project-card__stack">
-          {tech.map(t => (
-            <span key={t} className="project-card__pill">{t}</span>
+          {project.tech.map(tech => (
+            <span key={tech} className="project-card__pill">{tech}</span>
           ))}
         </div>
 
         <div className="project-card__actions">
           {github && (
             <a href={github} className="btn btn-small" target="_blank" rel="noopener noreferrer">
-              GitHub ↗
+              {t('projectsSection.github')}
             </a>
           )}
           {demo && (
             <a href={demo} className="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">
-              Live Demo ↗
+              {t('projectsSection.liveDemo')}
             </a>
           )}
           {!github && !demo && (
             <span className="btn btn-small" style={{ opacity: 0.5, cursor: 'default', pointerEvents: 'none' }}>
-              Research Project
+              {t('projectsSection.researchProject')}
             </span>
           )}
         </div>
