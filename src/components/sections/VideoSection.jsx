@@ -1,6 +1,6 @@
 import { useRef, useState, useEffect, useCallback } from 'react'
 import '../../css/video.css'
-import videoSrc from '../../assets/yibulianghbu-compressed.mp4'
+import videoSrc from '../../assets/yibulianghbu-web.mp4'
 import videoPoster from '../../assets/yibulianghbu-cover.jpg'
 import { useLanguage } from '../../i18n/LanguageContext'
 

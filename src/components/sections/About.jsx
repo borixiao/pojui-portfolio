@@ -1,5 +1,5 @@
 import '../../css/about.css'
-import photo from '../../assets/Brian.png'
+import photo from '../../assets/Brian.webp'
 import Lanyard from '../ui/Lanyard'
 import { useLanguage } from '../../i18n/LanguageContext'
 

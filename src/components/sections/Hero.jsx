@@ -1,7 +1,7 @@
 import '../../css/hero.css'
 import TextType from '../ui/TextType'
 import { useLanguage } from '../../i18n/LanguageContext'
-import heroPhoto from '../../assets/london-photo.jpg'
+import heroPhoto from '../../assets/london-photo.webp'
 
 export default function Hero() {
   const { lang, t } = useLanguage()
