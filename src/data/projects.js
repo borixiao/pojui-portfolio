@@ -14,11 +14,29 @@ import processing1 from '../assets/spaceFuelRun.webp'
 import Solarsystem from '../assets/Solarsystem.webp'
 import Fleurdeserre from '../assets/Fleurdeserre.webp'
 import winhornImg from '../assets/winhorn-mockup.webp'
+import memoryMuseumImg from '../assets/memory-museum-cover.webp'
 
 const WEB_APP = { en: 'Web App', 'zh-TW': '網頁應用', 'zh-CN': '网页应用' }
 const WEB_DEV_TAG = { en: 'WEB DEV', 'zh-TW': '網頁開發', 'zh-CN': '网页开发' }
 
 export const projects = [
+  {
+    id: 5,
+    title: "Memory Museum",
+    category: WEB_APP,
+    description: {
+      en: "A mobile-first web app that turns everyday objects into a personal museum. Photograph an item, let AI cut it out as a sticker or build a 3D model, then arrange it with notes, photos and audio on a memory canvas you can share by link. Available in English and Chinese.",
+      'zh-TW': '一個以手機體驗為主的網頁應用,把日常物件變成個人博物館。拍下物品後,可用 AI 去背做成貼紙或生成 3D 模型,再和文字、照片、音訊一起擺放在記憶畫布上,並透過連結分享。支援中英文介面。',
+      'zh-CN': '一个以手机体验为主的网页应用,把日常物件变成个人博物馆。拍下物品后,可用 AI 抠图做成贴纸或生成 3D 模型,再和文字、照片、音频一起摆放在记忆画布上,并通过链接分享。支持中英文界面。',
+    },
+    tech: ["JavaScript", "Vite", "Firebase", "OpenAI API", "Tripo 3D", "Capacitor", "Vercel"],
+    image: memoryMuseumImg,
+    color: "#f7f9fd",
+    accent: "#89452a",
+    github: null,
+    demo: "https://memory-museum-web.vercel.app/",
+    tag: WEB_DEV_TAG,
+  },
   {
     id: 1,
     title: "Artsy Dublin",
