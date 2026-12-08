@@ -10,10 +10,6 @@ function detectInitialLang() {
   if (typeof window === 'undefined') return 'en'
   const stored = window.localStorage.getItem(STORAGE_KEY)
   if (SUPPORTED.includes(stored)) return stored
-  const nav = window.navigator.language || ''
-  if (nav.startsWith('zh')) {
-    return /^zh-(CN|Hans|SG)/i.test(nav) ? 'zh-CN' : 'zh-TW'
-  }
   return 'en'
 }
 
