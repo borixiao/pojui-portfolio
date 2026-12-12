@@ -17,7 +17,9 @@ export default function ProcessingProjects() {
         </div>
 
         <div className="processing-section__grid processing-section__grid--open">
-          {processingProjects.map(p => (
+          {processingProjects.map(p => {
+            const href = p.demo || p.sourceCode
+            return (
             <div key={p.id} className="processing-block">
               <div className="processing-block__img">
                 {p.image
@@ -27,7 +29,11 @@ export default function ProcessingProjects() {
               </div>
 
               <p className="processing-block__label">{t('processing.cardLabel')}</p>
-              <h3 className="processing-block__title">{p.title}</h3>
+              <h3 className="processing-block__title">
+                {href ? (
+                  <a className="card-link" href={href} target="_blank" rel="noopener noreferrer">{p.title}</a>
+                ) : p.title}
+              </h3>
               <p className="processing-block__desc">{pick(p.description, lang)}</p>
 
               {p.tech && (
@@ -45,7 +51,8 @@ export default function ProcessingProjects() {
                 )}
               </div>
             </div>
-          ))}
+            )
+          })}
         </div>
       </div>
     </section>

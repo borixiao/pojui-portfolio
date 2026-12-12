@@ -579,3 +579,32 @@
     transform: translateY(0);
   }
 }
+
+/* Whole-card link: the title link is stretched over its card, and the
+   action buttons sit above it so they stay separately clickable. */
+.card-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.project-card__actions a,
+.processing-block__actions a {
+  position: relative;
+  z-index: 2;
+}
+
+.card-link:focus-visible {
+  outline: none;
+}
+
+.card-link:focus-visible::after {
+  outline: 2px solid var(--ink);
+  outline-offset: -4px;
+}

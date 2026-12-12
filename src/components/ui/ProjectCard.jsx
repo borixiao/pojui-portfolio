@@ -6,6 +6,8 @@ export default function ProjectCard({ project }) {
   const category = pick(project.category, lang)
   const description = pick(project.description, lang)
   const tag = pick(project.tag, lang)
+  // Clicking anywhere on the card opens this; the buttons still work on their own.
+  const href = demo || github
 
   return (
     <article className="project-card">
@@ -22,7 +24,11 @@ export default function ProjectCard({ project }) {
 
       <div className="project-card__body">
         <p className="project-card__category">{category}</p>
-        <h3 className="project-card__title">{title}</h3>
+        <h3 className="project-card__title">
+          {href ? (
+            <a className="card-link" href={href} target="_blank" rel="noopener noreferrer">{title}</a>
+          ) : title}
+        </h3>
         <p className="project-card__desc">{description}</p>
 
         <div className="project-card__stack">
